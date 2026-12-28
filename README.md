@@ -1,4 +1,4 @@
-# [BrimKit By Daniel Pow - Page](https://brimkit.github.io)
+# [BrimKit By Daniel Pow - Page](https://daniel-pow.github.io/brimkit.github.io)
 
 
 ## Introduction To Our BrimKit Main Site.
